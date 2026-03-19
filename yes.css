@@ -1,0 +1,117 @@
+* { box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: Arial, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, sans-serif;
+  background: radial-gradient(900px 500px at 20% 10%, #e8f2ff 0%, transparent 60%),
+              radial-gradient(900px 500px at 80% 20%, #ffe8f4 0%, transparent 55%),
+              #f6f7fb;
+  color: #0f172a;
+}
+
+.app{
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 24px;
+  background: rgba(255,255,255,0.85);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.title{
+  margin: 0 0 18px 0;
+  font-size: 28px;
+  letter-spacing: 0.2px;
+}
+
+.div2{
+  display: grid;
+  grid-template-columns: 1fr 180px 120px;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.div{
+  display: grid;
+  grid-template-columns: 1fr 180px 120px;
+  gap: 12px;
+  align-items: center;
+}
+
+.name1,
+.date1{
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: #ffffff;
+  outline: none;
+}
+
+.name1:focus,
+.date1:focus{
+  border-color: rgba(59, 130, 246, 0.6);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+.b1{
+  background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+  color: white;
+  border: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.b1:hover{ filter: brightness(1.03); }
+.b1:active{ transform: translateY(1px); }
+
+.b2{
+  background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.b2:hover{ filter: brightness(1.03); }
+.b2:active{ transform: translateY(1px); }
+
+.task-name{
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(248, 250, 252, 0.9);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.task-date{
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(248, 250, 252, 0.9);
+  font-variant-numeric: tabular-nums;
+}
+
+.empty{
+  grid-column: 1 / -1;
+  padding: 14px 12px;
+  border-radius: 12px;
+  border: 1px dashed rgba(15, 23, 42, 0.25);
+  background: rgba(248, 250, 252, 0.7);
+  color: rgba(15, 23, 42, 0.7);
+}
+
+@media (max-width: 640px){
+  .app{ margin: 22px 12px; padding: 18px; }
+  .div2{ grid-template-columns: 1fr; }
+  .div{ grid-template-columns: 1fr; }
+}
